@@ -1,0 +1,329 @@
+@import "tailwindcss";
+
+:root {
+  --font-poppins: 'Poppins', sans-serif;
+  --font-federo: 'Federo', sans-serif;
+}
+
+@theme inline {
+  --font-sans: var(--font-poppins);
+  --font-federo: var(--font-federo);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0A111F;
+  color: #FFFFFF;
+  font-family: var(--font-poppins), sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+}
+
+@media (width <= 768px) {
+  section {
+    padding: 4rem 1.5rem;
+  }
+}
+
+@media (width <= 480px) {
+  section {
+    padding: 3rem 1rem;
+  }
+}
+
+h1, h2, h3, p {
+  margin-bottom: 1.25rem;
+}
+
+h1 {
+  letter-spacing: -.02em;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h2 {
+  letter-spacing: -.01em;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+p {
+}
+
+@media (width <= 768px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  p {
+  }
+}
+
+/* Animations */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+
+.animation-delay-600 {
+  animation-delay: 0.6s;
+}
+
+.animation-delay-800 {
+  animation-delay: 0.8s;
+}
+
+/* Floating object animations */
+@keyframes float-music-note {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+  50% {
+    transform: translateY(0) rotate(-5deg);
+  }
+  75% {
+    transform: translateY(-15px) rotate(3deg);
+  }
+}
+
+@keyframes float-token {
+  0%, 100% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-40px) translateX(20px) rotate(120deg);
+  }
+  66% {
+    transform: translateY(0) translateX(0) rotate(240deg);
+  }
+}
+
+@keyframes float-wave {
+  0%, 100% {
+    transform: translateY(0) scaleX(1);
+  }
+  50% {
+    transform: translateY(-20px) scaleX(1.1);
+  }
+}
+
+@keyframes float-headphones {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(30px) rotate(-10deg);
+  }
+}
+
+@keyframes float-vinyl {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-35px) rotate(180deg);
+  }
+}
+
+@keyframes float-quarter-note {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(25px) rotate(15deg);
+  }
+}
+
+@keyframes float-sound-bars {
+  0%, 100% {
+    transform: translateY(0) scaleY(1);
+  }
+  50% {
+    transform: translateY(-25px) scaleY(1.2);
+  }
+}
+
+@keyframes float-token-stack {
+  0%, 100% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(45px) translateX(15px) rotate(-15deg);
+  }
+}
+
+@keyframes glow-orb-1 {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 0.15;
+  }
+}
+
+@keyframes glow-orb-2 {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 0.2;
+  }
+}
+
+@keyframes glow-orb-3 {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.18;
+  }
+}
+
+.animate-float-music-note {
+  animation: float-music-note 20s ease-in-out infinite;
+}
+
+.animate-float-token {
+  animation: float-token 15s ease-in-out infinite;
+}
+
+.animate-float-wave {
+  animation: float-wave 18s ease-in-out infinite;
+}
+
+.animate-float-headphones {
+  animation: float-headphones 22s ease-in-out infinite;
+}
+
+.animate-float-vinyl {
+  animation: float-vinyl 17s ease-in-out infinite;
+}
+
+.animate-float-quarter-note {
+  animation: float-quarter-note 14s ease-in-out infinite;
+}
+
+.animate-float-sound-bars {
+  animation: float-sound-bars 19s ease-in-out infinite;
+}
+
+.animate-float-token-stack {
+  animation: float-token-stack 16s ease-in-out infinite;
+}
+
+.animate-float-music-note-2 {
+  animation: float-music-note 18s ease-in-out infinite;
+  animation-delay: 3s;
+}
+
+.animate-float-token-2 {
+  animation: float-token 21s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+
+.animate-float-wave-2 {
+  animation: float-wave 25s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.animate-float-vinyl-2 {
+  animation: float-vinyl 19s ease-in-out infinite;
+  animation-delay: 4s;
+}
+
+.animate-float-quarter-note-2 {
+  animation: float-quarter-note 17s ease-in-out infinite;
+  animation-delay: 2.5s;
+}
+
+.animate-float-sound-bars-2 {
+  animation: float-sound-bars 23s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.animate-float-token-stack-2 {
+  animation: float-token-stack 20s ease-in-out infinite;
+  animation-delay: 3.5s;
+}
+
+.animate-glow-orb-4 {
+  animation: glow-orb-1 16s ease-in-out infinite;
+  animation-delay: 5s;
+}
+
+.animate-glow-orb-5 {
+  animation: glow-orb-2 18s ease-in-out infinite;
+  animation-delay: 6s;
+}
+
+.animate-glow-orb-1 {
+  animation: glow-orb-1 12s ease-in-out infinite;
+}
+
+.animate-glow-orb-2 {
+  animation: glow-orb-2 14s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.animate-glow-orb-3 {
+  animation: glow-orb-3 13s ease-in-out infinite;
+  animation-delay: 2s;
+}
